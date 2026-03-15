@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">સ્ટોકઇઝ</string>
+
+    <!-- Login Screen -->
+    <string name="login_header_title">સ્ટોકઇઝ</string>
+    <string name="login_header_subtitle">ઇન્વેન્ટરી મેનેજમેન્ટ</string>
+    <string name="hint_phone_number">ફોન નંબર</string>
+    <string name="hint_password">પાસવર્ડ</string>
+    <string name="button_login">લોગિન કરો</string>
+    <string name="toast_invalid_credentials">અમાન્ય ફોન નંબર અથવા પાસવર્ડ</string>
+
+    <!-- Dashboard Screen -->
+    <string name="title_dashboard">ડેશબોર્ડ</string>
+    <string name="card_total_products">કુલ પ્રોડક્ટ્સ</string>
+    <string name="card_low_stock">ઓછો સ્ટોક</string>
+    <string name="button_stock_in_out">સ્ટોક ઇન / આઉટ</string>
+    <string name="button_record_sale">વેચાણ રેકોર્ડ કરો</string>
+    <string name="button_daily_report">દૈનિક રિપોર્ટ જુઓ</string>
+    <string name="fab_add_product">નવી પ્રોડક્ટ ઉમેરો</string>
+
+    <!-- Product Screens -->
+    <string name="title_add_product">નવી પ્રોડક્ટ ઉમેરો</string>
+    <string name="title_product_list">પ્રોડક્ટ્સ</string>
+    <string name="hint_product_name">પ્રોડક્ટનું નામ (અનન્ય)</string>
+    <string name="hint_category">કેટેગરી</string>
+    <string name="hint_cost_price">ખરીદ કિંમત</string>
+    <string name="hint_selling_price">વેચાણ કિંમત</string>
+    <string name="hint_opening_stock">શરૂઆતનો સ્ટોક</string>
+    <string name="hint_low_stock_limit">ઓછા સ્ટોકની મર્યાદા</string>
+    <string name="button_save_product">પ્રોડક્ટ સેવ કરો</string>
+    <string name="toast_product_saved">પ્રોડક્ટ સફળતાપૂર્વક સેવ થઈ</string>
+    <string name="error_product_name_exists">આ પ્રોડક્ટનું નામ પહેલાથી જ અસ્તિત્વમાં છે.</string>
+    <string name="error_saving_product">પ્રોડક્ટ સેવ કરવામાં ભૂલ થઈ.</string>
+    <string name="error_field_empty">આ ફીલ્ડ ખાલી ન હોઈ શકે</string>
+    <string name="error_invalid_number">કૃપા કરીને માન્ય નંબર દાખલ કરો</string>
+
+    <!-- Stock Update Screen -->
+    <string name="title_update_stock">સ્ટોક અપડેટ કરો</string>
+    <string name="hint_select_product">પ્રોડક્ટ પસંદ કરો</string>
+    <string name="radio_stock_in">સ્ટોક ઇન</string>
+    <string name="radio_stock_out">સ્ટોક આઉટ</string>
+    <string name="hint_quantity">જથ્થો</string>
+    <string name="button_submit">સબમિટ કરો</string>
+    <string name="toast_stock_updated">સ્ટોક સફળતાપૂર્વક અપડેટ થયો</string>
+    <string name="error_stock_negative">સ્ટોક નકારાત્મક ન હોઈ શકે.</string>
+    <string name="error_select_product">કૃપા કરીને એક પ્રોડક્ટ પસંદ કરો</string>
+
+    <!-- Sales Screen -->
+    <string name="title_record_sale">વેચાણ રેકોર્ડ કરો</string>
+    <string name="hint_quantity_sold">વેચાયેલ જથ્થો</string>
+    <string name="toast_sale_recorded">વેચાણ સફળતાપૂર્વક રેકોર્ડ થયું</string>
+    <string name="error_not_enough_stock">વેચાણ પૂર્ણ કરવા માટે પૂરતો સ્ટોક નથી.</string>
+
+    <!-- Reports -->
+    <string name="title_low_stock_report">ઓછા સ્ટોકનો રિપોર્ટ</string>
+    <string name="title_daily_report">દૈનિક વેચાણ રિપોર્ટ</string>
+    <string name="report_date_prefix">આજની તારીખનો રિપોર્ટ: %s</string>
+    <string name="summary_sales">વેચાણ સારાંશ</string>
+    <string name="label_total_revenue">કુલ આવક:</string>
+    <string name="label_total_cost">કુલ ખર્ચ:</string>
+    <string name="label_total_profit">કુલ નફો:</string>
+    <string name="header_items_sold">આજે વેચાયેલી આઇટમ્સ</string>
+    <string name="label_no_sales">આ દિવસે કોઈ વેચાણ રેકોર્ડ થયું નથી.</string>
+    <string name="label_units_sold">(%d યુનિટ)</string>
+
+    <!-- General -->
+    <string name="category_other">અન્ય</string>
+    <string name="hint_custom_category">કસ્ટમ કેટેગરી દાખલ કરો</string>
+    <string name="dialog_delete_title">પ્રોડક્ટ કાઢી નાખો</string>
+    <string name="dialog_delete_message">શું તમે ખરેખર \'%s\' ને કાઢી નાખવા માંગો છો? આ ક્રિયાને પૂર્વવત્ કરી શકાતી નથી.</string>
+    <string name="button_delete">કાઢી નાખો</string>
+    <string name="button_cancel">રદ કરો</string>
+
+</resources>

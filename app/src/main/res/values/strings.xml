@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StockEase</string>
+
+    <!-- Branding -->
+    <string name="brand_credit_line">by The Urmile Company</string>
+    <string name="about_text">StockEase is a product by The Urmile Company.</string>
+
+    <!-- Login Screen -->
+    <string name="login_header_title">StockEase</string>
+    <string name="login_header_subtitle">Inventory Management</string>
+    <string name="hint_phone_number">Phone Number</string>
+    <string name="hint_password">Password</string>
+    <string name="button_login">Login</string>
+    <string name="toast_invalid_credentials">Invalid phone number or password</string>
+
+    <!-- Dashboard Screen -->
+    <string name="title_dashboard">Dashboard</string>
+    <string name="card_total_products">Total Products</string>
+    <string name="card_low_stock">Low Stock</string>
+    <string name="button_stock_in_out">Stock In / Out</string>
+    <string name="button_record_sale">Record Sale</string>
+    <string name="button_daily_report">View Daily Report</string>
+    <string name="fab_add_product">Add New Product</string>
+
+    <!-- Product Screens -->
+    <string name="title_add_product">Add New Product</string>
+    <string name="title_product_list">Products</string>
+    <string name="hint_product_name">Product Name (Unique)</string>
+    <string name="hint_category">Category</string>
+    <string name="hint_cost_price">Cost Price</string>
+    <string name="hint_selling_price">Selling Price</string>
+    <string name="hint_opening_stock">Opening Stock</string>
+    <string name="hint_low_stock_limit">Low Stock Limit</string>
+    <string name="button_save_product">Save Product</string>
+    <string name="toast_product_saved">Product saved successfully</string>
+    <string name="error_product_name_exists">This product name already exists.</string>
+    <string name="error_saving_product">Error saving product.</string>
+    <string name="error_field_empty">This field cannot be empty</string>
+    <string name="error_invalid_number">Please enter a valid number</string>
+
+    <!-- Stock Update Screen -->
+    <string name="title_update_stock">Update Stock</string>
+    <string name="hint_select_product">Select Product</string>
+    <string name="radio_stock_in">Stock In</string>
+    <string name="radio_stock_out">Stock Out</string>
+    <string name="hint_quantity">Quantity</string>
+    <string name="button_submit">Submit</string>
+    <string name="toast_stock_updated">Stock updated successfully</string>
+    <string name="error_stock_negative">Stock cannot be negative.</string>
+    <string name="error_select_product">Please select a product</string>
+
+    <!-- Sales Screen -->
+    <string name="title_record_sale">Record a Sale</string>
+    <string name="hint_quantity_sold">Quantity Sold</string>
+    <string name="toast_sale_recorded">Sale recorded successfully</string>
+    <string name="error_not_enough_stock">Not enough stock to complete sale.</string>
+
+    <!-- Reports -->
+    <string name="title_low_stock_report">Low Stock Report</string>
+    <string name="title_daily_report">Daily Sales Report</string>
+    <string name="report_date_prefix">Report for: %s</string>
+    <string name="summary_sales">Sales Summary</string>
+    <string name="label_total_revenue">Total Revenue:</string>
+    <string name="label_total_cost">Total Cost:</string>
+    <string name="label_total_profit">Total Profit:</string>
+    <string name="header_items_sold">Items Sold Today</string>
+    <string name="label_no_sales">No sales recorded for this day.</string>
+    <string name="label_units_sold">(%d units)</string>
+
+    <!-- General -->
+    <string name="category_other">Other</string>
+    <string name="hint_custom_category">Enter Custom Category</string>
+    <string name="dialog_delete_title">Delete Product</string>
+    <string name="dialog_delete_message">Are you sure you want to delete \'%s\'? This action cannot be undone.</string>
+    <string name="button_delete">Delete</string>
+    <string name="button_cancel">Cancel</string>
+
+</resources>

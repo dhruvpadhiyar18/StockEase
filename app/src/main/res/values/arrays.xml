@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="grocery_categories">
+        <item>Staples &amp; Grains</item>
+        <item>Pulses &amp; Lentils</item>
+        <item>Spices &amp; Masalas</item>
+        <item>Cooking Oils &amp; Ghee</item>
+        <item>Packaged &amp; Ready Foods</item>
+        <item>Snacks &amp; Namkeen</item>
+        <item>Sweets &amp; Confectionery</item>
+        <item>Beverages</item>
+        <item>Dairy &amp; Frozen</item>
+        <item>Household Essentials</item>
+        <item>Personal Care &amp; Hygiene</item>
+        <item>Pooja &amp; Religious Items</item>
+        <item>Fresh Fruits &amp; Vegetables</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="product_units">
+        <!-- Weight -->
+        <item>Kg</item>
+        <item>g</item>
+        <item>mg</item>
+        <!-- Volume -->
+        <item>L</item>
+        <item>ml</item>
+        <!-- Count / Pieces -->
+        <item>pc</item>
+        <item>pkt</item>
+        <item>btl</item>
+        <item>box</item>
+        <item>jar</item>
+        <item>can</item>
+        <!-- Bundles / Sets -->
+        <item>bndl</item>
+        <item>bunch</item>
+        <item>set</item>
+        <!-- Special Units -->
+        <item>pouch</item>
+        <item>sachet</item>
+        <item>bar</item>
+        <item>stick</item>
+        <item>roll</item>
+    </string-array>
+
+</resources>
